@@ -1,0 +1,236 @@
+[
+  {
+    "topic_id": "cache",
+    "title": "Agent 记忆淘汰与 KV / Prompt Cache",
+    "keywords": [
+      "LRU",
+      "LFU",
+      "KV Cache",
+      "Prompt Cache",
+      "记忆淘汰",
+      "缓存"
+    ],
+    "related_slugs": [
+      "lru-cache",
+      "lfu-cache"
+    ],
+    "related_tags": [
+      "doubly-linked-list"
+    ],
+    "bridge_insight": "用哈希表定位、链表维护新旧顺序。若前缀块大小不同，先定义显存预算，再比较按访问频次或最近使用时间淘汰的命中率。"
+  },
+  {
+    "topic_id": "dag",
+    "title": "Multi-Agent DAG 编排与环检测",
+    "keywords": [
+      "Multi-Agent",
+      "DAG",
+      "多智能体",
+      "任务编排",
+      "环检测",
+      "拓扑排序"
+    ],
+    "related_slugs": [
+      "course-schedule",
+      "course-schedule-ii"
+    ],
+    "related_tags": [
+      "topological-sort"
+    ],
+    "bridge_insight": "入度为零表示依赖已满足。队列耗尽后仍有未执行节点时，先检查环，再区分失败任务造成的阻塞。"
+  },
+  {
+    "topic_id": "rag",
+    "title": "RAG 多路召回与 Top-K 重排",
+    "keywords": [
+      "RAG",
+      "召回",
+      "重排",
+      "Top-K",
+      "Rerank",
+      "检索增强"
+    ],
+    "related_slugs": [
+      "merge-k-sorted-lists",
+      "kth-largest-element-in-an-array",
+      "top-k-frequent-elements"
+    ],
+    "related_tags": [
+      "heap-priority-queue"
+    ],
+    "bridge_insight": "每路保留一个有序候选即可做堆归并。不同检索器的分数未必可比，先做排名融合、文档去重，再选 Top-K。"
+  },
+  {
+    "topic_id": "window",
+    "title": "上下文窗口裁剪与滑动窗口限流",
+    "keywords": [
+      "Compaction",
+      "上下文窗口",
+      "滑动窗口",
+      "限流",
+      "上下文压缩"
+    ],
+    "related_slugs": [
+      "sliding-window-maximum",
+      "minimum-window-substring",
+      "longest-substring-without-repeating-characters"
+    ],
+    "related_tags": [
+      "sliding-window"
+    ],
+    "bridge_insight": "窗口预算按 token 计量。收缩时保护系统约束和成对的工具请求与响应，限流时则按时间淘汰过期事件。"
+  },
+  {
+    "topic_id": "trie",
+    "title": "Tool Router 前缀路由与 Guardrails",
+    "keywords": [
+      "Tool Router",
+      "前缀路由",
+      "Guardrails",
+      "敏感词",
+      "前缀树"
+    ],
+    "related_slugs": [
+      "implement-trie-prefix-tree",
+      "word-search-ii"
+    ],
+    "related_tags": [
+      "trie"
+    ],
+    "bridge_insight": "工具命名空间可按最长前缀匹配。敏感短语跨流式分块时要保留匹配状态，匹配结果仍须结合语境判断。"
+  },
+  {
+    "topic_id": "tree",
+    "title": "ReAct / ToT 搜索树与 AST 解析",
+    "keywords": [
+      "ReAct",
+      "ToT",
+      "AST",
+      "搜索树",
+      "结构化输出"
+    ],
+    "related_slugs": [
+      "serialize-and-deserialize-binary-tree",
+      "binary-tree-level-order-traversal",
+      "decode-string"
+    ],
+    "related_tags": [
+      "binary-tree"
+    ],
+    "bridge_insight": "层序展开受候选宽度和预算限制。保存节点时记录父节点与动作，解析嵌套输出时用栈维护尚未完成的结构。"
+  },
+  {
+    "topic_id": "checkpoint",
+    "title": "Agent Checkpoint 快照与回滚",
+    "keywords": [
+      "Checkpoint",
+      "快照",
+      "回滚",
+      "时间轴"
+    ],
+    "related_slugs": [
+      "time-based-key-value-store",
+      "min-stack",
+      "snapshot-array"
+    ],
+    "related_tags": [
+      "binary-search"
+    ],
+    "bridge_insight": "按键保存变更序列，二分定位不晚于目标版本的最后一条记录。恢复状态时要单独处理已发生的外部副作用。"
+  },
+  {
+    "topic_id": "graph",
+    "title": "GraphRAG 图检索与实体消歧",
+    "keywords": [
+      "GraphRAG",
+      "知识图谱",
+      "实体消歧",
+      "并查集"
+    ],
+    "related_slugs": [
+      "number-of-islands",
+      "word-ladder",
+      "redundant-connection"
+    ],
+    "related_tags": [
+      "union-find"
+    ],
+    "bridge_insight": "并查集合并已确认等价的实体，BFS 限制多跳检索范围。低置信度相似关系应保留为边，避免错误合并沿链传递。"
+  },
+  {
+    "topic_id": "chunk",
+    "title": "文档语义切分与相似度评估",
+    "keywords": [
+      "Chunking",
+      "语义切分",
+      "编辑距离",
+      "相似度",
+      "文档分块"
+    ],
+    "related_slugs": [
+      "word-break",
+      "edit-distance",
+      "longest-common-subsequence"
+    ],
+    "related_tags": [
+      "dynamic-programming"
+    ],
+    "bridge_insight": "用动态规划选择符合长度预算的切分点，把跨段语义损失计入代价。编辑距离可衡量字面改动，语义质量另做检索评测。"
+  },
+  {
+    "topic_id": "schedule",
+    "title": "并发 Tool Call 调度与区间合并",
+    "keywords": [
+      "Tool Call",
+      "工具调用",
+      "区间合并",
+      "并发调度"
+    ],
+    "related_slugs": [
+      "task-scheduler",
+      "merge-intervals"
+    ],
+    "related_tags": [
+      "greedy"
+    ],
+    "bridge_insight": "合并资源占用区间后计算可用时间，按冷却时间调度同一工具。存在依赖或写冲突时需要约束可并行集合。"
+  },
+  {
+    "topic_id": "stream",
+    "title": "流式 SSE / JSON 结构校验",
+    "keywords": [
+      "SSE",
+      "JSON",
+      "流式",
+      "括号闭合",
+      "增量解析"
+    ],
+    "related_slugs": [
+      "valid-parentheses",
+      "basic-calculator-ii"
+    ],
+    "related_tags": [
+      "stack"
+    ],
+    "bridge_insight": "跨数据帧保留括号栈、字符串和转义状态。括号闭合只表示结构可能完整，交给 JSON 解析器与 schema 做最终校验。"
+  },
+  {
+    "topic_id": "sampling",
+    "title": "数据流采样与向量分位数检索",
+    "keywords": [
+      "采样",
+      "向量检索",
+      "分位数",
+      "中位数",
+      "近邻"
+    ],
+    "related_slugs": [
+      "find-median-from-data-stream",
+      "k-closest-points-to-origin"
+    ],
+    "related_tags": [
+      "heap-priority-queue"
+    ],
+    "bridge_insight": "双堆维护精确中位数，固定大小的堆保留最近 K 个向量。内存受限时需说明采样误差与召回损失。"
+  }
+]

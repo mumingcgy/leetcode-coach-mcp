@@ -1,0 +1,56 @@
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[project]
+name = "leetcode-coach-mcp"
+version = "0.2.0"
+description = "Bilingual LeetCode review, spaced repetition, company sprint planning, and Agent interview KB bridging over MCP"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "mumingcgy" }]
+keywords = [
+    "mcp",
+    "model-context-protocol",
+    "leetcode",
+    "spaced-repetition",
+    "interview",
+    "ai-agent",
+    "obsidian",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Education",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = ["mcp>=1.20,<2", "httpx>=0.27,<1", "pydantic>=2.10,<3", "beautifulsoup4>=4.12,<5", "markdownify>=1.1,<2", "tzdata>=2025.1", "PyYAML>=6,<7"]
+
+[project.urls]
+Homepage = "https://github.com/mumingcgy/leetcode-coach-mcp"
+Repository = "https://github.com/mumingcgy/leetcode-coach-mcp"
+Issues = "https://github.com/mumingcgy/leetcode-coach-mcp/issues"
+
+[project.scripts]
+leetcode-coach-mcp = "leetcode_coach_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.25", "ruff>=0.11"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+extend-exclude = [".venv-*"]
+target-version = 'py311'
+[tool.ruff.lint]
+select = ['E4','E7','E9','F','I','C4']

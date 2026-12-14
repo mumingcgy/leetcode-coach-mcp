@@ -1,0 +1,1689 @@
+{
+  "bytedance": [
+    {
+      "title_slug": "lru-cache",
+      "title": "LRU 缓存",
+      "difficulty": "Medium",
+      "tags": [
+        "design",
+        "hash-table",
+        "linked-list",
+        "doubly-linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "如果给每个键增加过期时间，如何避免读取已过期的数据？"
+    },
+    {
+      "title_slug": "longest-substring-without-repeating-characters",
+      "title": "无重复字符的最长子串",
+      "difficulty": "Medium",
+      "tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ],
+      "frequency": 5,
+      "interview_note": "输入分批到达时需要保留哪些窗口状态？"
+    },
+    {
+      "title_slug": "kth-largest-element-in-an-array",
+      "title": "数组中的第K个最大元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 5,
+      "interview_note": "重复值很多时，三路划分如何缩小搜索范围？"
+    },
+    {
+      "title_slug": "reverse-linked-list",
+      "title": "反转链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "如何只反转指定区间并接回两端？"
+    },
+    {
+      "title_slug": "two-sum",
+      "title": "两数之和",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "hash-table"
+      ],
+      "frequency": 4,
+      "interview_note": "若要求输出所有下标对，如何处理重复元素？"
+    },
+    {
+      "title_slug": "3sum",
+      "title": "三数之和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "two-pointers",
+        "sorting"
+      ],
+      "frequency": 5,
+      "interview_note": "排序后如何保证不重复输出同一组值？"
+    },
+    {
+      "title_slug": "merge-two-sorted-lists",
+      "title": "合并两个有序链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "当两个链表共享尾部时如何避免成环？"
+    },
+    {
+      "title_slug": "merge-k-sorted-lists",
+      "title": "合并 K 个升序链表",
+      "difficulty": "Hard",
+      "tags": [
+        "linked-list",
+        "divide-and-conquer",
+        "heap-priority-queue",
+        "merge-sort",
+        "tournament-sort"
+      ],
+      "frequency": 4,
+      "interview_note": "如果每一路都来自远程分页接口，堆中要保留什么？"
+    },
+    {
+      "title_slug": "number-of-islands",
+      "title": "岛屿数量",
+      "difficulty": "Medium",
+      "tags": [
+        "depth-first-search",
+        "breadth-first-search",
+        "union-find",
+        "array",
+        "matrix"
+      ],
+      "frequency": 4,
+      "interview_note": "每次新增一块陆地后，怎样增量维护岛屿数量？"
+    },
+    {
+      "title_slug": "top-k-frequent-elements",
+      "title": "前 K 个高频元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "hash-table",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 3,
+      "interview_note": "海量数据无法全部放入内存时如何分片聚合？"
+    },
+    {
+      "title_slug": "merge-intervals",
+      "title": "合并区间",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "sorting",
+        "quicksort"
+      ],
+      "frequency": 4,
+      "interview_note": "半开区间首尾相接时应该合并吗？"
+    },
+    {
+      "title_slug": "binary-tree-level-order-traversal",
+      "title": "二叉树的层序遍历",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "breadth-first-search",
+        "binary-tree"
+      ],
+      "frequency": 4,
+      "interview_note": "怎样直接输出每层最右侧的节点？"
+    },
+    {
+      "title_slug": "valid-parentheses",
+      "title": "有效的括号",
+      "difficulty": "Easy",
+      "tags": [
+        "stack",
+        "string",
+        "bracket-sequences"
+      ],
+      "frequency": 4,
+      "interview_note": "如何忽略字符串字面量内的括号并报告首个错误位置？"
+    },
+    {
+      "title_slug": "maximum-subarray",
+      "title": "最大子数组和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "dynamic-programming"
+      ],
+      "frequency": 4,
+      "interview_note": "全负数时如何同时返回最优区间的左右端点？"
+    },
+    {
+      "title_slug": "search-in-rotated-sorted-array",
+      "title": "搜索旋转排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "binary-search"
+      ],
+      "frequency": 4,
+      "interview_note": "数组允许重复值后，最坏复杂度是否改变？"
+    },
+    {
+      "title_slug": "linked-list-cycle",
+      "title": "环形链表",
+      "difficulty": "Easy",
+      "tags": [
+        "hash-table",
+        "linked-list",
+        "two-pointers",
+        "floyds-cycle-finding-algorithm"
+      ],
+      "frequency": 4,
+      "interview_note": "能否用常数空间定位环入口并计算环长？"
+    },
+    {
+      "title_slug": "sliding-window-maximum",
+      "title": "滑动窗口最大值",
+      "difficulty": "Hard",
+      "tags": [
+        "queue",
+        "array",
+        "sliding-window",
+        "monotonic-queue",
+        "heap-priority-queue",
+        "range-minimum-maximum-query"
+      ],
+      "frequency": 4,
+      "interview_note": "相同最大值先后过期时如何维护队列？"
+    },
+    {
+      "title_slug": "longest-palindromic-substring",
+      "title": "最长回文子串",
+      "difficulty": "Medium",
+      "tags": [
+        "two-pointers",
+        "string",
+        "dynamic-programming",
+        "manacher"
+      ],
+      "frequency": 4,
+      "interview_note": "如何统计所有回文子串而不存下每个子串？"
+    },
+    {
+      "title_slug": "reverse-nodes-in-k-group",
+      "title": "K 个一组翻转链表",
+      "difficulty": "Hard",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "尾段不足 K 个节点时怎样保持原顺序？"
+    },
+    {
+      "title_slug": "best-time-to-buy-and-sell-stock",
+      "title": "买卖股票的最佳时机",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "dynamic-programming"
+      ],
+      "frequency": 3,
+      "interview_note": "如果可以交易两次，状态需要增加哪个维度？"
+    },
+    {
+      "title_slug": "lowest-common-ancestor-of-a-binary-tree",
+      "title": "二叉树的最近公共祖先",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "depth-first-search",
+        "binary-tree",
+        "lowest-common-ancestor",
+        "binary-lifting"
+      ],
+      "frequency": 4,
+      "interview_note": "如何判断目标节点之一根本不在树中？"
+    },
+    {
+      "title_slug": "sort-an-array",
+      "title": "排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting-sort",
+        "radix-sort",
+        "sorting",
+        "heap-priority-queue",
+        "merge-sort"
+      ],
+      "frequency": 4,
+      "interview_note": "输入近乎有序时如何控制递归深度？"
+    },
+    {
+      "title_slug": "minimum-window-substring",
+      "title": "最小覆盖子串",
+      "difficulty": "Hard",
+      "tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ],
+      "frequency": 4,
+      "interview_note": "目标中存在重复字符时何时可以收缩窗口？"
+    },
+    {
+      "title_slug": "add-strings",
+      "title": "字符串相加",
+      "difficulty": "Easy",
+      "tags": [
+        "math",
+        "string",
+        "simulation"
+      ],
+      "frequency": 4,
+      "interview_note": "超长数字按块存储时如何传递进位？"
+    },
+    {
+      "title_slug": "compare-version-numbers",
+      "title": "比较版本号",
+      "difficulty": "Medium",
+      "tags": [
+        "two-pointers",
+        "string"
+      ],
+      "frequency": 4,
+      "interview_note": "段值可能超出整数范围时如何比较？"
+    },
+    {
+      "title_slug": "lfu-cache",
+      "title": "LFU 缓存",
+      "difficulty": "Hard",
+      "tags": [
+        "design",
+        "hash-table",
+        "linked-list",
+        "doubly-linked-list"
+      ],
+      "frequency": 3,
+      "interview_note": "如何在同频的键之间实现最近最少使用淘汰？"
+    },
+    {
+      "title_slug": "binary-tree-zigzag-level-order-traversal",
+      "title": "二叉树的锯齿形层序遍历",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "breadth-first-search",
+        "binary-tree"
+      ],
+      "frequency": 4,
+      "interview_note": "不反转数组时怎样确定每个节点在该层的位置？"
+    },
+    {
+      "title_slug": "remove-nth-node-from-end-of-list",
+      "title": "删除链表的倒数第 N 个结点",
+      "difficulty": "Medium",
+      "tags": [
+        "linked-list",
+        "two-pointers"
+      ],
+      "frequency": 5,
+      "interview_note": "如何统一处理删除头节点和删除末尾节点？"
+    },
+    {
+      "title_slug": "sort-list",
+      "title": "排序链表",
+      "difficulty": "Medium",
+      "tags": [
+        "linked-list",
+        "two-pointers",
+        "divide-and-conquer",
+        "sorting",
+        "merge-sort"
+      ],
+      "frequency": 3,
+      "interview_note": "自底向上的归并如何避免递归栈开销？"
+    },
+    {
+      "title_slug": "reverse-linked-list-ii",
+      "title": "反转链表 II",
+      "difficulty": "Medium",
+      "tags": [
+        "linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "反转区间恰好从头节点开始时如何处理？"
+    },
+    {
+      "title_slug": "add-two-numbers",
+      "title": "两数相加",
+      "difficulty": "Medium",
+      "tags": [
+        "recursion",
+        "linked-list",
+        "math"
+      ],
+      "frequency": 3,
+      "interview_note": "如果数字改成高位在前，怎样避免修改输入？"
+    },
+    {
+      "title_slug": "binary-tree-right-side-view",
+      "title": "二叉树的右视图",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "depth-first-search",
+        "breadth-first-search",
+        "binary-tree"
+      ],
+      "frequency": 4,
+      "interview_note": "优先访问右子树时如何判断每层的首个节点？"
+    }
+  ],
+  "xiaohongshu": [
+    {
+      "title_slug": "lru-cache",
+      "title": "LRU 缓存",
+      "difficulty": "Medium",
+      "tags": [
+        "design",
+        "hash-table",
+        "linked-list",
+        "doubly-linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "如果给每个键增加过期时间，如何避免读取已过期的数据？"
+    },
+    {
+      "title_slug": "longest-substring-without-repeating-characters",
+      "title": "无重复字符的最长子串",
+      "difficulty": "Medium",
+      "tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ],
+      "frequency": 4,
+      "interview_note": "输入分批到达时需要保留哪些窗口状态？"
+    },
+    {
+      "title_slug": "kth-largest-element-in-an-array",
+      "title": "数组中的第K个最大元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 5,
+      "interview_note": "重复值很多时，三路划分如何缩小搜索范围？"
+    },
+    {
+      "title_slug": "reverse-linked-list",
+      "title": "反转链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "如何只反转指定区间并接回两端？"
+    },
+    {
+      "title_slug": "two-sum",
+      "title": "两数之和",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "hash-table"
+      ],
+      "frequency": 3,
+      "interview_note": "若要求输出所有下标对，如何处理重复元素？"
+    },
+    {
+      "title_slug": "3sum",
+      "title": "三数之和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "two-pointers",
+        "sorting"
+      ],
+      "frequency": 4,
+      "interview_note": "排序后如何保证不重复输出同一组值？"
+    },
+    {
+      "title_slug": "merge-two-sorted-lists",
+      "title": "合并两个有序链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 3,
+      "interview_note": "当两个链表共享尾部时如何避免成环？"
+    },
+    {
+      "title_slug": "merge-k-sorted-lists",
+      "title": "合并 K 个升序链表",
+      "difficulty": "Hard",
+      "tags": [
+        "linked-list",
+        "divide-and-conquer",
+        "heap-priority-queue",
+        "merge-sort",
+        "tournament-sort"
+      ],
+      "frequency": 5,
+      "interview_note": "如果每一路都来自远程分页接口，堆中要保留什么？"
+    },
+    {
+      "title_slug": "number-of-islands",
+      "title": "岛屿数量",
+      "difficulty": "Medium",
+      "tags": [
+        "depth-first-search",
+        "breadth-first-search",
+        "union-find",
+        "array",
+        "matrix"
+      ],
+      "frequency": 4,
+      "interview_note": "每次新增一块陆地后，怎样增量维护岛屿数量？"
+    },
+    {
+      "title_slug": "top-k-frequent-elements",
+      "title": "前 K 个高频元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "hash-table",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 5,
+      "interview_note": "海量数据无法全部放入内存时如何分片聚合？"
+    },
+    {
+      "title_slug": "merge-intervals",
+      "title": "合并区间",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "sorting",
+        "quicksort"
+      ],
+      "frequency": 4,
+      "interview_note": "半开区间首尾相接时应该合并吗？"
+    },
+    {
+      "title_slug": "binary-tree-level-order-traversal",
+      "title": "二叉树的层序遍历",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "breadth-first-search",
+        "binary-tree"
+      ],
+      "frequency": 3,
+      "interview_note": "怎样直接输出每层最右侧的节点？"
+    },
+    {
+      "title_slug": "valid-parentheses",
+      "title": "有效的括号",
+      "difficulty": "Easy",
+      "tags": [
+        "stack",
+        "string",
+        "bracket-sequences"
+      ],
+      "frequency": 4,
+      "interview_note": "如何忽略字符串字面量内的括号并报告首个错误位置？"
+    },
+    {
+      "title_slug": "maximum-subarray",
+      "title": "最大子数组和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "dynamic-programming"
+      ],
+      "frequency": 3,
+      "interview_note": "全负数时如何同时返回最优区间的左右端点？"
+    },
+    {
+      "title_slug": "search-in-rotated-sorted-array",
+      "title": "搜索旋转排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "binary-search"
+      ],
+      "frequency": 3,
+      "interview_note": "数组允许重复值后，最坏复杂度是否改变？"
+    },
+    {
+      "title_slug": "linked-list-cycle",
+      "title": "环形链表",
+      "difficulty": "Easy",
+      "tags": [
+        "hash-table",
+        "linked-list",
+        "two-pointers",
+        "floyds-cycle-finding-algorithm"
+      ],
+      "frequency": 3,
+      "interview_note": "能否用常数空间定位环入口并计算环长？"
+    },
+    {
+      "title_slug": "sliding-window-maximum",
+      "title": "滑动窗口最大值",
+      "difficulty": "Hard",
+      "tags": [
+        "queue",
+        "array",
+        "sliding-window",
+        "monotonic-queue",
+        "heap-priority-queue",
+        "range-minimum-maximum-query"
+      ],
+      "frequency": 3,
+      "interview_note": "相同最大值先后过期时如何维护队列？"
+    },
+    {
+      "title_slug": "longest-palindromic-substring",
+      "title": "最长回文子串",
+      "difficulty": "Medium",
+      "tags": [
+        "two-pointers",
+        "string",
+        "dynamic-programming",
+        "manacher"
+      ],
+      "frequency": 3,
+      "interview_note": "如何统计所有回文子串而不存下每个子串？"
+    },
+    {
+      "title_slug": "reverse-nodes-in-k-group",
+      "title": "K 个一组翻转链表",
+      "difficulty": "Hard",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "尾段不足 K 个节点时怎样保持原顺序？"
+    },
+    {
+      "title_slug": "best-time-to-buy-and-sell-stock",
+      "title": "买卖股票的最佳时机",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "dynamic-programming"
+      ],
+      "frequency": 3,
+      "interview_note": "如果可以交易两次，状态需要增加哪个维度？"
+    },
+    {
+      "title_slug": "lowest-common-ancestor-of-a-binary-tree",
+      "title": "二叉树的最近公共祖先",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "depth-first-search",
+        "binary-tree",
+        "lowest-common-ancestor",
+        "binary-lifting"
+      ],
+      "frequency": 3,
+      "interview_note": "如何判断目标节点之一根本不在树中？"
+    },
+    {
+      "title_slug": "sort-an-array",
+      "title": "排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting-sort",
+        "radix-sort",
+        "sorting",
+        "heap-priority-queue",
+        "merge-sort"
+      ],
+      "frequency": 3,
+      "interview_note": "输入近乎有序时如何控制递归深度？"
+    },
+    {
+      "title_slug": "minimum-window-substring",
+      "title": "最小覆盖子串",
+      "difficulty": "Hard",
+      "tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ],
+      "frequency": 3,
+      "interview_note": "目标中存在重复字符时何时可以收缩窗口？"
+    },
+    {
+      "title_slug": "course-schedule",
+      "title": "课程表",
+      "difficulty": "Medium",
+      "tags": [
+        "depth-first-search",
+        "breadth-first-search",
+        "graph",
+        "topological-sort",
+        "directed-acyclic-graph"
+      ],
+      "frequency": 4,
+      "interview_note": "如何构造一条实际的循环依赖路径？"
+    },
+    {
+      "title_slug": "implement-trie-prefix-tree",
+      "title": "实现 Trie (前缀树)",
+      "difficulty": "Medium",
+      "tags": [
+        "design",
+        "trie",
+        "hash-table",
+        "string"
+      ],
+      "frequency": 4,
+      "interview_note": "前缀查询需要按热度返回前三项时如何更新节点？"
+    },
+    {
+      "title_slug": "k-closest-points-to-origin",
+      "title": "最接近原点的 K 个点",
+      "difficulty": "Medium",
+      "tags": [
+        "geometry",
+        "array",
+        "math",
+        "divide-and-conquer",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue",
+        "k-d-tree"
+      ],
+      "frequency": 5,
+      "interview_note": "距离相同时如何保证多次返回的结果顺序稳定？"
+    },
+    {
+      "title_slug": "find-median-from-data-stream",
+      "title": "数据流的中位数",
+      "difficulty": "Hard",
+      "tags": [
+        "design",
+        "two-pointers",
+        "data-stream",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 4,
+      "interview_note": "若支持删除旧数据，两个堆如何延迟删除？"
+    },
+    {
+      "title_slug": "word-break",
+      "title": "单词拆分",
+      "difficulty": "Medium",
+      "tags": [
+        "trie",
+        "memoization",
+        "array",
+        "hash-table",
+        "string",
+        "dynamic-programming",
+        "brute-force-search"
+      ],
+      "frequency": 4,
+      "interview_note": "如何恢复一组切分并避免重复搜索？"
+    },
+    {
+      "title_slug": "edit-distance",
+      "title": "编辑距离",
+      "difficulty": "Medium",
+      "tags": [
+        "string",
+        "dynamic-programming"
+      ],
+      "frequency": 4,
+      "interview_note": "编辑操作代价不同时如何修改状态转移？"
+    },
+    {
+      "title_slug": "longest-common-subsequence",
+      "title": "最长公共子序列",
+      "difficulty": "Medium",
+      "tags": [
+        "string",
+        "dynamic-programming",
+        "longest-common-subsequence"
+      ],
+      "frequency": 3,
+      "interview_note": "只保留一行状态后能否还原公共子序列？"
+    },
+    {
+      "title_slug": "permutations",
+      "title": "全排列",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "backtracking"
+      ],
+      "frequency": 3,
+      "interview_note": "如何在存在重复数字时只生成唯一排列？"
+    },
+    {
+      "title_slug": "word-search-ii",
+      "title": "单词搜索 II",
+      "difficulty": "Hard",
+      "tags": [
+        "trie",
+        "array",
+        "string",
+        "backtracking",
+        "matrix"
+      ],
+      "frequency": 3,
+      "interview_note": "多个词共享前缀时如何减少重复的网格搜索？"
+    }
+  ],
+  "alibaba": [
+    {
+      "title_slug": "lru-cache",
+      "title": "LRU 缓存",
+      "difficulty": "Medium",
+      "tags": [
+        "design",
+        "hash-table",
+        "linked-list",
+        "doubly-linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "如果给每个键增加过期时间，如何避免读取已过期的数据？"
+    },
+    {
+      "title_slug": "longest-substring-without-repeating-characters",
+      "title": "无重复字符的最长子串",
+      "difficulty": "Medium",
+      "tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ],
+      "frequency": 4,
+      "interview_note": "输入分批到达时需要保留哪些窗口状态？"
+    },
+    {
+      "title_slug": "kth-largest-element-in-an-array",
+      "title": "数组中的第K个最大元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 4,
+      "interview_note": "重复值很多时，三路划分如何缩小搜索范围？"
+    },
+    {
+      "title_slug": "reverse-linked-list",
+      "title": "反转链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "如何只反转指定区间并接回两端？"
+    },
+    {
+      "title_slug": "two-sum",
+      "title": "两数之和",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "hash-table"
+      ],
+      "frequency": 4,
+      "interview_note": "若要求输出所有下标对，如何处理重复元素？"
+    },
+    {
+      "title_slug": "3sum",
+      "title": "三数之和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "two-pointers",
+        "sorting"
+      ],
+      "frequency": 4,
+      "interview_note": "排序后如何保证不重复输出同一组值？"
+    },
+    {
+      "title_slug": "merge-two-sorted-lists",
+      "title": "合并两个有序链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "当两个链表共享尾部时如何避免成环？"
+    },
+    {
+      "title_slug": "merge-k-sorted-lists",
+      "title": "合并 K 个升序链表",
+      "difficulty": "Hard",
+      "tags": [
+        "linked-list",
+        "divide-and-conquer",
+        "heap-priority-queue",
+        "merge-sort",
+        "tournament-sort"
+      ],
+      "frequency": 4,
+      "interview_note": "如果每一路都来自远程分页接口，堆中要保留什么？"
+    },
+    {
+      "title_slug": "number-of-islands",
+      "title": "岛屿数量",
+      "difficulty": "Medium",
+      "tags": [
+        "depth-first-search",
+        "breadth-first-search",
+        "union-find",
+        "array",
+        "matrix"
+      ],
+      "frequency": 5,
+      "interview_note": "每次新增一块陆地后，怎样增量维护岛屿数量？"
+    },
+    {
+      "title_slug": "top-k-frequent-elements",
+      "title": "前 K 个高频元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "hash-table",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 4,
+      "interview_note": "海量数据无法全部放入内存时如何分片聚合？"
+    },
+    {
+      "title_slug": "merge-intervals",
+      "title": "合并区间",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "sorting",
+        "quicksort"
+      ],
+      "frequency": 5,
+      "interview_note": "半开区间首尾相接时应该合并吗？"
+    },
+    {
+      "title_slug": "binary-tree-level-order-traversal",
+      "title": "二叉树的层序遍历",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "breadth-first-search",
+        "binary-tree"
+      ],
+      "frequency": 4,
+      "interview_note": "怎样直接输出每层最右侧的节点？"
+    },
+    {
+      "title_slug": "valid-parentheses",
+      "title": "有效的括号",
+      "difficulty": "Easy",
+      "tags": [
+        "stack",
+        "string",
+        "bracket-sequences"
+      ],
+      "frequency": 5,
+      "interview_note": "如何忽略字符串字面量内的括号并报告首个错误位置？"
+    },
+    {
+      "title_slug": "maximum-subarray",
+      "title": "最大子数组和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "dynamic-programming"
+      ],
+      "frequency": 4,
+      "interview_note": "全负数时如何同时返回最优区间的左右端点？"
+    },
+    {
+      "title_slug": "search-in-rotated-sorted-array",
+      "title": "搜索旋转排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "binary-search"
+      ],
+      "frequency": 4,
+      "interview_note": "数组允许重复值后，最坏复杂度是否改变？"
+    },
+    {
+      "title_slug": "linked-list-cycle",
+      "title": "环形链表",
+      "difficulty": "Easy",
+      "tags": [
+        "hash-table",
+        "linked-list",
+        "two-pointers",
+        "floyds-cycle-finding-algorithm"
+      ],
+      "frequency": 4,
+      "interview_note": "能否用常数空间定位环入口并计算环长？"
+    },
+    {
+      "title_slug": "sliding-window-maximum",
+      "title": "滑动窗口最大值",
+      "difficulty": "Hard",
+      "tags": [
+        "queue",
+        "array",
+        "sliding-window",
+        "monotonic-queue",
+        "heap-priority-queue",
+        "range-minimum-maximum-query"
+      ],
+      "frequency": 5,
+      "interview_note": "相同最大值先后过期时如何维护队列？"
+    },
+    {
+      "title_slug": "longest-palindromic-substring",
+      "title": "最长回文子串",
+      "difficulty": "Medium",
+      "tags": [
+        "two-pointers",
+        "string",
+        "dynamic-programming",
+        "manacher"
+      ],
+      "frequency": 5,
+      "interview_note": "如何统计所有回文子串而不存下每个子串？"
+    },
+    {
+      "title_slug": "reverse-nodes-in-k-group",
+      "title": "K 个一组翻转链表",
+      "difficulty": "Hard",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "尾段不足 K 个节点时怎样保持原顺序？"
+    },
+    {
+      "title_slug": "best-time-to-buy-and-sell-stock",
+      "title": "买卖股票的最佳时机",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "dynamic-programming"
+      ],
+      "frequency": 4,
+      "interview_note": "如果可以交易两次，状态需要增加哪个维度？"
+    },
+    {
+      "title_slug": "lowest-common-ancestor-of-a-binary-tree",
+      "title": "二叉树的最近公共祖先",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "depth-first-search",
+        "binary-tree",
+        "lowest-common-ancestor",
+        "binary-lifting"
+      ],
+      "frequency": 5,
+      "interview_note": "如何判断目标节点之一根本不在树中？"
+    },
+    {
+      "title_slug": "sort-an-array",
+      "title": "排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting-sort",
+        "radix-sort",
+        "sorting",
+        "heap-priority-queue",
+        "merge-sort"
+      ],
+      "frequency": 4,
+      "interview_note": "输入近乎有序时如何控制递归深度？"
+    },
+    {
+      "title_slug": "minimum-window-substring",
+      "title": "最小覆盖子串",
+      "difficulty": "Hard",
+      "tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ],
+      "frequency": 4,
+      "interview_note": "目标中存在重复字符时何时可以收缩窗口？"
+    },
+    {
+      "title_slug": "course-schedule",
+      "title": "课程表",
+      "difficulty": "Medium",
+      "tags": [
+        "depth-first-search",
+        "breadth-first-search",
+        "graph",
+        "topological-sort",
+        "directed-acyclic-graph"
+      ],
+      "frequency": 5,
+      "interview_note": "如何构造一条实际的循环依赖路径？"
+    },
+    {
+      "title_slug": "implement-trie-prefix-tree",
+      "title": "实现 Trie (前缀树)",
+      "difficulty": "Medium",
+      "tags": [
+        "design",
+        "trie",
+        "hash-table",
+        "string"
+      ],
+      "frequency": 5,
+      "interview_note": "前缀查询需要按热度返回前三项时如何更新节点？"
+    },
+    {
+      "title_slug": "lfu-cache",
+      "title": "LFU 缓存",
+      "difficulty": "Hard",
+      "tags": [
+        "design",
+        "hash-table",
+        "linked-list",
+        "doubly-linked-list"
+      ],
+      "frequency": 4,
+      "interview_note": "如何在同频的键之间实现最近最少使用淘汰？"
+    },
+    {
+      "title_slug": "task-scheduler",
+      "title": "任务调度器",
+      "difficulty": "Medium",
+      "tags": [
+        "greedy",
+        "array",
+        "hash-table",
+        "counting",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 4,
+      "interview_note": "若任务耗时不同，原来的贪心下界还成立吗？"
+    },
+    {
+      "title_slug": "k-closest-points-to-origin",
+      "title": "最接近原点的 K 个点",
+      "difficulty": "Medium",
+      "tags": [
+        "geometry",
+        "array",
+        "math",
+        "divide-and-conquer",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue",
+        "k-d-tree"
+      ],
+      "frequency": 3,
+      "interview_note": "距离相同时如何保证多次返回的结果顺序稳定？"
+    },
+    {
+      "title_slug": "find-median-from-data-stream",
+      "title": "数据流的中位数",
+      "difficulty": "Hard",
+      "tags": [
+        "design",
+        "two-pointers",
+        "data-stream",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 4,
+      "interview_note": "若支持删除旧数据，两个堆如何延迟删除？"
+    },
+    {
+      "title_slug": "word-break",
+      "title": "单词拆分",
+      "difficulty": "Medium",
+      "tags": [
+        "trie",
+        "memoization",
+        "array",
+        "hash-table",
+        "string",
+        "dynamic-programming",
+        "brute-force-search"
+      ],
+      "frequency": 3,
+      "interview_note": "如何恢复一组切分并避免重复搜索？"
+    },
+    {
+      "title_slug": "course-schedule-ii",
+      "title": "课程表 II",
+      "difficulty": "Medium",
+      "tags": [
+        "depth-first-search",
+        "breadth-first-search",
+        "graph",
+        "topological-sort"
+      ],
+      "frequency": 3,
+      "interview_note": "如果每轮可并发执行若干任务，如何输出分层结果？"
+    },
+    {
+      "title_slug": "time-based-key-value-store",
+      "title": "基于时间的键值存储",
+      "difficulty": "Medium",
+      "tags": [
+        "design",
+        "hash-table",
+        "string",
+        "binary-search"
+      ],
+      "frequency": 3,
+      "interview_note": "如果时间戳乱序到达，写入与查询如何权衡？"
+    }
+  ],
+  "tencent": [
+    {
+      "title_slug": "lru-cache",
+      "title": "LRU 缓存",
+      "difficulty": "Medium",
+      "tags": [
+        "design",
+        "hash-table",
+        "linked-list",
+        "doubly-linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "如果给每个键增加过期时间，如何避免读取已过期的数据？"
+    },
+    {
+      "title_slug": "longest-substring-without-repeating-characters",
+      "title": "无重复字符的最长子串",
+      "difficulty": "Medium",
+      "tags": [
+        "hash-table",
+        "string",
+        "sliding-window"
+      ],
+      "frequency": 5,
+      "interview_note": "输入分批到达时需要保留哪些窗口状态？"
+    },
+    {
+      "title_slug": "kth-largest-element-in-an-array",
+      "title": "数组中的第K个最大元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 5,
+      "interview_note": "重复值很多时，三路划分如何缩小搜索范围？"
+    },
+    {
+      "title_slug": "reverse-linked-list",
+      "title": "反转链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "如何只反转指定区间并接回两端？"
+    },
+    {
+      "title_slug": "two-sum",
+      "title": "两数之和",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "hash-table"
+      ],
+      "frequency": 4,
+      "interview_note": "若要求输出所有下标对，如何处理重复元素？"
+    },
+    {
+      "title_slug": "3sum",
+      "title": "三数之和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "two-pointers",
+        "sorting"
+      ],
+      "frequency": 4,
+      "interview_note": "排序后如何保证不重复输出同一组值？"
+    },
+    {
+      "title_slug": "merge-two-sorted-lists",
+      "title": "合并两个有序链表",
+      "difficulty": "Easy",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "当两个链表共享尾部时如何避免成环？"
+    },
+    {
+      "title_slug": "merge-k-sorted-lists",
+      "title": "合并 K 个升序链表",
+      "difficulty": "Hard",
+      "tags": [
+        "linked-list",
+        "divide-and-conquer",
+        "heap-priority-queue",
+        "merge-sort",
+        "tournament-sort"
+      ],
+      "frequency": 5,
+      "interview_note": "如果每一路都来自远程分页接口，堆中要保留什么？"
+    },
+    {
+      "title_slug": "number-of-islands",
+      "title": "岛屿数量",
+      "difficulty": "Medium",
+      "tags": [
+        "depth-first-search",
+        "breadth-first-search",
+        "union-find",
+        "array",
+        "matrix"
+      ],
+      "frequency": 4,
+      "interview_note": "每次新增一块陆地后，怎样增量维护岛屿数量？"
+    },
+    {
+      "title_slug": "top-k-frequent-elements",
+      "title": "前 K 个高频元素",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "hash-table",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting",
+        "quickselect",
+        "sorting",
+        "heap-priority-queue"
+      ],
+      "frequency": 4,
+      "interview_note": "海量数据无法全部放入内存时如何分片聚合？"
+    },
+    {
+      "title_slug": "merge-intervals",
+      "title": "合并区间",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "sorting",
+        "quicksort"
+      ],
+      "frequency": 3,
+      "interview_note": "半开区间首尾相接时应该合并吗？"
+    },
+    {
+      "title_slug": "binary-tree-level-order-traversal",
+      "title": "二叉树的层序遍历",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "breadth-first-search",
+        "binary-tree"
+      ],
+      "frequency": 4,
+      "interview_note": "怎样直接输出每层最右侧的节点？"
+    },
+    {
+      "title_slug": "valid-parentheses",
+      "title": "有效的括号",
+      "difficulty": "Easy",
+      "tags": [
+        "stack",
+        "string",
+        "bracket-sequences"
+      ],
+      "frequency": 4,
+      "interview_note": "如何忽略字符串字面量内的括号并报告首个错误位置？"
+    },
+    {
+      "title_slug": "maximum-subarray",
+      "title": "最大子数组和",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "dynamic-programming"
+      ],
+      "frequency": 5,
+      "interview_note": "全负数时如何同时返回最优区间的左右端点？"
+    },
+    {
+      "title_slug": "search-in-rotated-sorted-array",
+      "title": "搜索旋转排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "binary-search"
+      ],
+      "frequency": 4,
+      "interview_note": "数组允许重复值后，最坏复杂度是否改变？"
+    },
+    {
+      "title_slug": "linked-list-cycle",
+      "title": "环形链表",
+      "difficulty": "Easy",
+      "tags": [
+        "hash-table",
+        "linked-list",
+        "two-pointers",
+        "floyds-cycle-finding-algorithm"
+      ],
+      "frequency": 4,
+      "interview_note": "能否用常数空间定位环入口并计算环长？"
+    },
+    {
+      "title_slug": "sliding-window-maximum",
+      "title": "滑动窗口最大值",
+      "difficulty": "Hard",
+      "tags": [
+        "queue",
+        "array",
+        "sliding-window",
+        "monotonic-queue",
+        "heap-priority-queue",
+        "range-minimum-maximum-query"
+      ],
+      "frequency": 4,
+      "interview_note": "相同最大值先后过期时如何维护队列？"
+    },
+    {
+      "title_slug": "longest-palindromic-substring",
+      "title": "最长回文子串",
+      "difficulty": "Medium",
+      "tags": [
+        "two-pointers",
+        "string",
+        "dynamic-programming",
+        "manacher"
+      ],
+      "frequency": 4,
+      "interview_note": "如何统计所有回文子串而不存下每个子串？"
+    },
+    {
+      "title_slug": "reverse-nodes-in-k-group",
+      "title": "K 个一组翻转链表",
+      "difficulty": "Hard",
+      "tags": [
+        "recursion",
+        "linked-list"
+      ],
+      "frequency": 5,
+      "interview_note": "尾段不足 K 个节点时怎样保持原顺序？"
+    },
+    {
+      "title_slug": "best-time-to-buy-and-sell-stock",
+      "title": "买卖股票的最佳时机",
+      "difficulty": "Easy",
+      "tags": [
+        "array",
+        "dynamic-programming"
+      ],
+      "frequency": 4,
+      "interview_note": "如果可以交易两次，状态需要增加哪个维度？"
+    },
+    {
+      "title_slug": "lowest-common-ancestor-of-a-binary-tree",
+      "title": "二叉树的最近公共祖先",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "depth-first-search",
+        "binary-tree",
+        "lowest-common-ancestor",
+        "binary-lifting"
+      ],
+      "frequency": 4,
+      "interview_note": "如何判断目标节点之一根本不在树中？"
+    },
+    {
+      "title_slug": "sort-an-array",
+      "title": "排序数组",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "divide-and-conquer",
+        "bucket-sort",
+        "counting-sort",
+        "radix-sort",
+        "sorting",
+        "heap-priority-queue",
+        "merge-sort"
+      ],
+      "frequency": 5,
+      "interview_note": "输入近乎有序时如何控制递归深度？"
+    },
+    {
+      "title_slug": "add-strings",
+      "title": "字符串相加",
+      "difficulty": "Easy",
+      "tags": [
+        "math",
+        "string",
+        "simulation"
+      ],
+      "frequency": 4,
+      "interview_note": "超长数字按块存储时如何传递进位？"
+    },
+    {
+      "title_slug": "compare-version-numbers",
+      "title": "比较版本号",
+      "difficulty": "Medium",
+      "tags": [
+        "two-pointers",
+        "string"
+      ],
+      "frequency": 4,
+      "interview_note": "段值可能超出整数范围时如何比较？"
+    },
+    {
+      "title_slug": "binary-tree-zigzag-level-order-traversal",
+      "title": "二叉树的锯齿形层序遍历",
+      "difficulty": "Medium",
+      "tags": [
+        "tree",
+        "breadth-first-search",
+        "binary-tree"
+      ],
+      "frequency": 3,
+      "interview_note": "不反转数组时怎样确定每个节点在该层的位置？"
+    },
+    {
+      "title_slug": "edit-distance",
+      "title": "编辑距离",
+      "difficulty": "Medium",
+      "tags": [
+        "string",
+        "dynamic-programming"
+      ],
+      "frequency": 3,
+      "interview_note": "编辑操作代价不同时如何修改状态转移？"
+    },
+    {
+      "title_slug": "longest-common-subsequence",
+      "title": "最长公共子序列",
+      "difficulty": "Medium",
+      "tags": [
+        "string",
+        "dynamic-programming",
+        "longest-common-subsequence"
+      ],
+      "frequency": 4,
+      "interview_note": "只保留一行状态后能否还原公共子序列？"
+    },
+    {
+      "title_slug": "permutations",
+      "title": "全排列",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "backtracking"
+      ],
+      "frequency": 3,
+      "interview_note": "如何在存在重复数字时只生成唯一排列？"
+    },
+    {
+      "title_slug": "min-stack",
+      "title": "最小栈",
+      "difficulty": "Medium",
+      "tags": [
+        "stack",
+        "design"
+      ],
+      "frequency": 4,
+      "interview_note": "栈中有多个最小值时如何同步弹出？"
+    },
+    {
+      "title_slug": "serialize-and-deserialize-binary-tree",
+      "title": "二叉树的序列化与反序列化",
+      "difficulty": "Hard",
+      "tags": [
+        "tree",
+        "depth-first-search",
+        "breadth-first-search",
+        "design",
+        "string",
+        "binary-tree"
+      ],
+      "frequency": 3,
+      "interview_note": "怎样设计空节点编码以唯一还原树形？"
+    },
+    {
+      "title_slug": "decode-string",
+      "title": "字符串解码",
+      "difficulty": "Medium",
+      "tags": [
+        "stack",
+        "recursion",
+        "string"
+      ],
+      "frequency": 3,
+      "interview_note": "如何防止解码结果过大耗尽内存？"
+    },
+    {
+      "title_slug": "basic-calculator",
+      "title": "基本计算器",
+      "difficulty": "Hard",
+      "tags": [
+        "stack",
+        "recursion",
+        "math",
+        "string"
+      ],
+      "frequency": 4,
+      "interview_note": "如何区分一元负号和二元减号？"
+    },
+    {
+      "title_slug": "power-of-two",
+      "title": "2 的幂",
+      "difficulty": "Easy",
+      "tags": [
+        "bit-manipulation",
+        "recursion",
+        "math"
+      ],
+      "frequency": 3,
+      "interview_note": "有符号整数中的最小负数为何需要单独排除？"
+    },
+    {
+      "title_slug": "find-all-duplicates-in-an-array",
+      "title": "数组中重复的数据",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "hash-table",
+        "sorting"
+      ],
+      "frequency": 4,
+      "interview_note": "如何恢复原数组并保持常数额外空间？"
+    },
+    {
+      "title_slug": "search-a-2d-matrix-ii",
+      "title": "搜索二维矩阵 II",
+      "difficulty": "Medium",
+      "tags": [
+        "array",
+        "binary-search",
+        "divide-and-conquer",
+        "matrix"
+      ],
+      "frequency": 4,
+      "interview_note": "从右上角开始时每次能排除哪一行或列？"
+    }
+  ]
+}

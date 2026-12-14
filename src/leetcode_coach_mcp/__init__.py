@@ -1,0 +1,1 @@
+"""LeetCode Coach MCP."""
